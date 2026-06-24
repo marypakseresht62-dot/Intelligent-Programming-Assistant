@@ -76,7 +76,7 @@ streamlit run app.py
 Generate a quiz about React Hooks
 Generate a FastAPI CRUD example
 Create a roadmap for becoming a Backend Developer
-Review this repository: https://github.com/username/repo
+Review github rep
 Find resources for learning Docker
 ```
 
